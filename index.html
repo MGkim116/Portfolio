@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김민건 포트폴리오</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;700&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="#">🧑‍💻 김민건</a>
+        <nav class="nav">
+            <a href="#about">소개</a>
+            <a href="#hobbies">취미</a>
+            <a href="#awards">수상 이력</a>
+            <a href="#contact">연락</a>
+            <button id="themeToggle" aria-label="toggle theme">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h1><span class="hi">안녕하세요!</span> 저는 <span class="name gradient-text">김민건</span>이에요 👋</h1>
+            <p class="typewriter" data-text="코딩으로 아이디어를 현실로 만드는 중입니다."></p>
+            <div class="cta">
+                <a href="#hobbies" class="btn primary">내 취미 보기</a>
+                <a href="#contact" class="btn">문의하기</a>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <h2>소개</h2>
+            <p>게임 만들기, 웹페이지 꾸미기, 문제 풀기를 좋아해요. 요즘은 HTML/CSS/JS로 재미있는 인터랙션을 만들고 있어요.</p>
+        </section>
+
+        <section id="info" class="section">
+            <h2>정보</h2>
+            <ul class="info-grid">
+                <li><span class="label">이름</span><span class="value">김민건</span></li>
+                <li><span class="label">성별</span><span class="value">남</span></li>
+                <li><span class="label">소속</span><span class="value">광남중학교 1학년</span></li>
+                <li><span class="label">생일</span><span class="value">2012년 1월 16일</span></li>
+                <li><span class="label">꿈</span><span class="value">파일럿, 프로그래머머</span></li>
+            </ul>
+        </section>
+
+        <section id="hobbies" class="section">
+            <h2>취미</h2>
+            <div class="cards">
+                <article class="card reveal">
+                    <h3>축구하기</h3>
+                    <p>레알마드리드의 팬이에요. 친구들과 자주 축구를 하며, 축구를 못하는 날엔 집에서 축구경기를 봐요.</p>
+                </article>
+                <article class="card reveal">
+                    <h3>음악듣기</h3>
+                    <p>외국 힙합, 국내 팝 등을 좋아합니다. 대한민국의 가수인 PATEKO를 좋아하고, 외국 가수인 Central Cee를 좋아합니다.</p>
+                </article>
+                <article class="card reveal">
+                    <h3>F1 경기보기</h3>
+                    <p>스쿠데리아 페라리의 팬이에요. 긴장감 넘치는 레이싱을 보면 스트레스가 풀려요.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="awards" class="section">
+            <h2>이력</h2>
+            <ul class="timeline">
+                <li><strong>2018</strong> 대한태권도협회 1품 자격 취득</li>
+                <li><strong>2019</strong> 대한태권도협회 2품 자격 취득</li>
+                <li><strong>2019</strong> 곡성문화원 그림대회 대상</li>
+                <li><strong>2019</strong> YCT 1급 취득</li>
+                <li><strong>2020</strong> YCT 2급 취득</li>
+                <li><strong>2022</strong> 곡성문화원 그림대회 대상</li>
+                </li>
+            </ul>
+        </section>
+
+        <section id="roadmap" class="section">
+            <h2>학습 로드맵</h2>
+            <div class="cards">
+                <article class="card reveal">
+                    <h3>1단계: 웹 기본기</h3>
+                    <p>HTML/CSS/JS로 페이지와 간단한 인터랙션 만들기</p>
+                </article>
+                <article class="card reveal">
+                    <h3>2단계: 프로젝트</h3>
+                    <p>작은 웹앱을 3개 완성하기</p>
+                </article>
+                <article class="card reveal">
+                    <h3>3단계: 협업/배포</h3>
+                    <p>GitHub로 협업하고 GitHub Pages로 배포해보기</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="faq" class="section">
+            <h2>FAQ</h2>
+            <div class="faq">
+                <details class="reveal">
+                    <summary>코딩을 어떻게 시작했나요?</summary>
+                    <p>게임을 좋아해서 나만의 게임을 만들고 싶게 되어서 시작했어요.</p>
+                </details>
+                <details class="reveal">
+                    <summary>요즘 배우는 기술은 무엇인가요?</summary>
+                    <p>HTML, CSS, JavaScript와 AI를 사용하여 멋진 페이지들을 만들면서, 아두이노, 파이썬, 데이터분석 같은 다양한 범주의 기술들을 시도해 보고 있어요.</p>
+                </details>
+                <details class="reveal">
+                    <summary>앞으로의 목표는 무엇인가요?</summary>
+                    <p>작은 프로젝트를 꾸준히 완성하고, 멋진 포트폴리오를 쌓아서, 제가 원하는 진로로 나아가는 것 입니다.</p>
+                </details>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>연락</h2>
+            <form id="contactForm" class="contact-form" novalidate>
+                <input type="text" name="name" placeholder="이름" required />
+                <input type="email" name="email" placeholder="이메일" required />
+                <textarea name="message" placeholder="메시지" rows="4" required></textarea>
+                <button type="submit" class="btn primary">보내기</button>
+                <p class="form-status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>© <span id="year"></span> 김민건</span>
+        <div class="social">
+            <a class="btn small" href="mailto:example@example.com">이메일</a>
+            <a class="btn small" href="#" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <a href="#home" class="to-top" aria-label="back to top">⬆️</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
